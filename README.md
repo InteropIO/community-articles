@@ -8,6 +8,11 @@ A list of Community guides, tutorials and examples
 
 :pencil2: [Customize Themes in io.Connect Desktop](https://github.com/InteropIO/community-articles/tree/master/desktop/customizing-themes-in-io.connect-desktop) 
 
+## io.Connect Browser
+[Browse io.Connect Browser resources](browser/README.md) | [FAQs](browser/FAQ.md)
+
+[How to Target an Interop Instance When agm Is Undefined in the Main App](browser/targeting-interop-instances/README.md) — Diagnose missing `agm` details and target a specific app instance when invoking an Interop method.
+
 ## io.Insights
 🚀 [Gettings Started with io.Insights](https://github.com/InteropIO/community-articles/blob/master/insights/get-started-with-insights)
 
