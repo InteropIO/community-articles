@@ -6,7 +6,7 @@ Technical guides, implementation examples, configuration references, and trouble
 
 | Product | Knowledge-base articles | FAQs |
 | --- | ---: | ---: |
-| [io.Connect Desktop](desktop/README.md) | 18 | [FAQs (52)](desktop/FAQ.md) |
+| [io.Connect Desktop](desktop/README.md) | 19 | [FAQs (52)](desktop/FAQ.md) |
 | [io.Connect Browser](browser/README.md) | 5 | [FAQs (6)](browser/FAQ.md) |
 | [io.Manager](manager/README.md) | 1 | [FAQs (1)](manager/FAQ.md) |
 | [io.Insights](insights/README.md) | 6 | [FAQs (5)](insights/FAQ.md) |
