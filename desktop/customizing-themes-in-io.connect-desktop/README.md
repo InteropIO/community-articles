@@ -1,15 +1,15 @@
-# **Customize Themes in io.Connect Desktop**
+# Customize Themes in io.Connect Desktop
 
-_Author: [Georgi Georgiev](https://community.interop.io/u/georgi_g)_
+*Author: [Georgi Georgiev](https://community.interop.io/u/georgi_g/summary)*
 
-This guide explains how theming works in io.Connect Desktop and how to build your own theme pack from scratch.
+Shows theme configuration and customization for Desktop and Browser, including theme selectors, CSS styling, operating-system theme changes, and persistence of the selected theme.
 
-It covers:
-- The structure of a theme pack (manifest + color tokens + assets).
-- How io.Connect loads themes, fallback rules, and how overrides are resolved.
-- The full list of configurable UI areas (window chrome, panels, buttons, lists, notifications, etc.).
-- How to preview and test changes during development.
-- Packaging and distributing a theme so it can be selected by users.
+[Read the full article](https://community.interop.io/t/customize-themes-in-io-connect-desktop/16)
 
-Full guide:  
-https://community.interop.io/t/customize-themes-in-io-connect-desktop/16
+Jump to a section:
+
+- [Defining the Available Themes](https://community.interop.io/t/customize-themes-in-io-connect-desktop/16#p-19-defining-the-available-themes-1)
+- [A. Default themes](https://community.interop.io/t/customize-themes-in-io-connect-desktop/16#p-19-a-default-themes-2)
+- [B. Theme persistence](https://community.interop.io/t/customize-themes-in-io-connect-desktop/16#p-19-b-theme-persistence-3)
+
+[io.Connect Desktop resources](../README.md) | [FAQs](../FAQ.md)
