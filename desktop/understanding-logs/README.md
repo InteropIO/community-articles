@@ -1,14 +1,14 @@
-## Understanding logs in io.Connect  
+# Understanding logs in io.Connect
+
 *Author: [Simeon Stoimenov](https://community.interop.io/u/simeon_s/summary)*
 
-This guide breaks down how logging works across io.Connect Desktop and io.Connect Browser, what gets logged, and how to configure it for troubleshooting and observability.
+Explains io.Connect log files, analysis tools, crash reports, output types, and log rotation, with examples of how to use the logs during troubleshooting.
 
-It covers:
-- The io.Connect logging architecture and where logs originate (runtime, apps, Interop, shell, extensions).
-- Log levels, what each level includes, and how to adjust them via `system.json` or app config.
-- The structure of log entries, including key fields that help you trace issues (timestamps, component names, correlation IDs, errors).
-- Where logs are stored on disk in Desktop vs Browser and how rotation/retention works.
-- How to enable more detailed logs for debugging issues in production or local development.
+[Read the full article](https://community.interop.io/t/understanding-logs-in-io-connect/36)
 
-Full guide:  
-https://community.interop.io/t/understanding-logs-in-io-connect/36
+Jump to a section:
+
+- [How are the log files structured in io.Connect?](https://community.interop.io/t/understanding-logs-in-io-connect/36#p-43-how-are-the-log-files-structured-in-ioconnect-1)
+- [Reviewing Log Files – Best Practices & Use cases](https://community.interop.io/t/understanding-logs-in-io-connect/36#p-43-reviewing-log-files-best-practices-use-cases-14)
+
+[io.Connect Desktop resources](../README.md) | [FAQs](../FAQ.md)

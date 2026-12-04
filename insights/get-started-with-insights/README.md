@@ -1,15 +1,14 @@
 # Getting Started with io.Insights
 
-*Author: Velko Nikolov*
+*Author: [Velko Nikolov](https://community.interop.io/u/velkonikolov/summary)*
 
-This guide covers the essentials needed to start collecting and inspecting telemetry from io.Connect apps using io.Insights (OpenTelemetry-based tracing).
+Introduces the io.Insights telemetry pipeline and OpenTelemetry concepts, then outlines the components and sample setup needed to collect and visualize platform and application signals.
 
-It includes:
-- How tracing works in io.Connect Desktop and Browser, what data is emitted, and how spans are structured.
-- Enabling io.Insights via the `system.json` (Desktop) or main app config (Browser), including exporter setup and pointing to your OTEL collector.
-- Verifying whether telemetry is flowing using basic Grafana/Tempo queries.
-- Understanding key span attributes (user, app name, component, error info) so you can filter and slice traces effectively.
-- A minimal working example you can copy to enable tracing in your environment.
+[Read the full article](https://community.interop.io/t/getting-started-with-io-insights/55)
 
-Full guide:  
-https://community.interop.io/t/getting-started-with-io-insights/55
+Jump to a section:
+
+- [How does io.Insights work?](https://community.interop.io/t/getting-started-with-io-insights/55#p-90-how-does-ioinsights-work-2)
+- [Sample Setup](https://community.interop.io/t/getting-started-with-io-insights/55#p-90-sample-setup-7)
+
+[io.Insights resources](../README.md) | [FAQs](../FAQ.md)
