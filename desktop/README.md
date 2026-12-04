@@ -4,6 +4,7 @@ Technical guides, examples, and troubleshooting resources from the interop.io Co
 
 ## Knowledge base
 
+- [Key io.Connect Integration Concepts Explained](key-io-connect-integration-concepts-explained/README.md) — Explains Shared Contexts, Channels, Workspace and Window Context, Interop Methods, Streams, Intents, and Pub/Sub through examples of cross-application data sharing and workflow handoffs.
 - [Check out the io.Connect Desktop Testing Skill for coding agents](check-out-the-io-connect-desktop-testing-skill-for-coding-agents/README.md) — Shows how to find and update the Seed Project's WebdriverIO testing skill, repair a missing test setup, and run a focused end-to-end specification with a coding agent.
 - [Customize an Empty Workspace State with WorkspaceContents](../browser/customize-an-empty-workspace-state-with-workspacecontents/README.md) — Demonstrates a custom React WorkspaceContents component for empty Workspaces, including a drag-state guard that avoids displaying the empty state during window dragging.
 - [io.Connect Patterns and APIs: Making the Right Choice](io-connect-patterns-and-apis-making-the-right-choice/README.md) — Compares communication patterns and API choices using mechanism tables, workflow scenarios, and a decision flowchart for shared state, service calls, handoffs, streaming, and scoped context.
